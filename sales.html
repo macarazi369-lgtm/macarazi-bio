@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta
+    name="description"
+    content="Sales opportunity at macarazi.com — Sell software to restaurants and keep 20% of the collected setup fee for every deal you close."
+  />
+  <title>Sales opportunity — macarazi.com</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./sales.css" />
+</head>
+<body>
+  <main class="sales-wrap">
+    <a class="brand-link" href="./index.html">
+      <span class="brand-square" aria-hidden="true">M</span>
+      <span>macarazi.com</span>
+    </a>
+
+    <header class="sales-hero">
+      <h1>Sell software to restaurants</h1>
+      <p>
+        I&rsquo;m building a commission-only sales team. You keep
+        <strong>20% of the collected setup fee</strong> for every restaurant you close.
+        Fill out the short application below.
+      </p>
+    </header>
+
+    <div class="stack">
+      <!-- Card 1: What you'll be selling -->
+      <section class="panel" aria-labelledby="selling-heading">
+        <h2 class="panel-title" id="selling-heading">What you&rsquo;ll be selling</h2>
+        <p class="panel-desc">
+          A restaurant platform that handles QR-code ordering, online ordering,
+          payments, kitchen and bar order management, and sales reporting. You sell
+          the setup and development of it to restaurants.
+        </p>
+
+        <ul class="feature-grid">
+          <li><span class="tick" aria-hidden="true">&#10003;</span><span>QR-code ordering</span></li>
+          <li><span class="tick" aria-hidden="true">&#10003;</span><span>Online ordering</span></li>
+          <li><span class="tick" aria-hidden="true">&#10003;</span><span>Payments</span></li>
+          <li><span class="tick" aria-hidden="true">&#10003;</span><span>Kitchen &amp; bar order management</span></li>
+          <li><span class="tick" aria-hidden="true">&#10003;</span><span>Sales reporting</span></li>
+        </ul>
+      </section>
+
+      <!-- Card 2: What you could earn -->
+      <section class="panel" aria-labelledby="earn-heading">
+        <h2 class="panel-title" id="earn-heading">What you could earn</h2>
+        <p class="panel-desc">Commission is 20% of collected setup/development fees.</p>
+
+        <div class="earn-table" role="table" aria-label="Example 20% commission payouts">
+          <div class="earn-row" role="row">
+            <span class="earn-project" role="cell">&#8358;800,000 project</span>
+            <span class="earn-payout" role="cell">&#8358;160,000</span>
+          </div>
+          <div class="earn-row" role="row">
+            <span class="earn-project" role="cell">&#8358;1,500,000 project</span>
+            <span class="earn-payout" role="cell">&#8358;300,000</span>
+          </div>
+          <div class="earn-row" role="row">
+            <span class="earn-project" role="cell">&#8358;3,000,000 project</span>
+            <span class="earn-payout" role="cell">&#8358;600,000</span>
+          </div>
+        </div>
+
+        <p class="earn-disclaimer">These figures are illustrations, not guaranteed earnings.</p>
+      </section>
+
+      <!-- Card 3: Structured Application Form -->
+      <form class="panel" data-lead-form="sales">
+        <!-- Section 1: About you -->
+        <div class="form-section">
+          <h2 class="section-heading">About you</h2>
+          <div class="grid-2">
+            <div class="field">
+              <label for="sales-name">Full name</label>
+              <input id="sales-name" name="name" type="text" placeholder="Your name" required />
+            </div>
+
+            <div class="field">
+              <label for="sales-phone">WhatsApp number</label>
+              <input id="sales-phone" name="phone" type="tel" placeholder="0803 000 0000" required />
+            </div>
+
+            <div class="field">
+              <label for="sales-location">Location</label>
+              <input id="sales-location" name="location" type="text" placeholder="City, state" required />
+            </div>
+
+            <div class="field">
+              <label for="sales-tiktok">TikTok</label>
+              <input id="sales-tiktok" name="tiktok" type="text" placeholder="@username or link" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 2: Experience & fit -->
+        <div class="form-section">
+          <h2 class="section-heading">Experience &amp; fit</h2>
+          <div class="field-stack">
+            <div class="field">
+              <span class="field-label">Do you have previous sales experience? <span class="req">*</span></span>
+              <div class="toggle-row" role="radiogroup" aria-label="Do you have previous sales experience?">
+                <label class="toggle-opt">
+                  <input type="radio" name="experience" value="Yes" required />
+                  <span>Yes</span>
+                </label>
+                <label class="toggle-opt">
+                  <input type="radio" name="experience" value="No" required />
+                  <span>No</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="sales-kind">What kind of sales have you done?</label>
+              <textarea
+                id="sales-kind"
+                name="sales_kind"
+                placeholder="Briefly: what did you sell, and where?"
+              ></textarea>
+            </div>
+
+            <div class="field">
+              <label for="sales-closed">Have you personally closed deals before? Tell me about one.</label>
+              <textarea
+                id="sales-closed"
+                name="closed_deal"
+                placeholder="What was it, and how did you close it?"
+              ></textarea>
+            </div>
+
+            <div class="field">
+              <span class="field-label">Comfortable working on a 20% commission-only basis? <span class="req">*</span></span>
+              <div class="toggle-row" role="radiogroup" aria-label="Comfortable working on a 20% commission-only basis?">
+                <label class="toggle-opt">
+                  <input type="radio" name="commission_ok" value="Yes" required />
+                  <span>Yes</span>
+                </label>
+                <label class="toggle-opt">
+                  <input type="radio" name="commission_ok" value="No" required />
+                  <span>No</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="sales-video">Pitch video <span class="opt">(optional)</span></label>
+              <input
+                id="sales-video"
+                name="pitch_video"
+                type="text"
+                placeholder="Link to you pitching a product or service"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 3: Screening -->
+        <div class="form-section">
+          <h2 class="section-heading">Screening</h2>
+          <div class="field-stack">
+            <div class="field">
+              <label for="sales-prospects">If you joined today, how would you find your first five restaurant prospects?</label>
+              <textarea
+                id="sales-prospects"
+                name="first_five"
+                placeholder="Walk me through your plan."
+                required
+              ></textarea>
+            </div>
+
+            <div class="field">
+              <label for="sales-objection">A restaurant owner says they already use WhatsApp for orders and don&rsquo;t need software. How would you respond?</label>
+              <textarea
+                id="sales-objection"
+                name="whatsapp_objection"
+                placeholder="Your response."
+                required
+              ></textarea>
+            </div>
+          </div>
+
+          <label class="privacy-box">
+            <input type="checkbox" name="privacy_agreed" value="Yes" required />
+            <span class="privacy-text">
+              <strong>Privacy.</strong> Your details (including your WhatsApp number and TikTok) are collected only to review this application and to contact you about the role. They are stored securely, never sold, and not shared with third parties. I agree to this use of my information.
+            </span>
+          </label>
+
+          <button class="submit-btn" type="submit">
+            <span>Submit application</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+
+          <div class="form-success" role="status" aria-live="polite">
+            <strong>Application received.</strong>
+            <p>Thanks for applying. We&rsquo;ll review your answers and reach out on WhatsApp if shortlisted.</p>
+            <div class="success-actions">
+              <a class="secondary-link" data-wa-link href="https://wa.me/2348137260008" target="_blank" rel="noopener noreferrer">Send copy on WhatsApp &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <footer class="sales-footer">
+      <span>macarazi.com</span>
+      <a href="./index.html">&larr; Back to all links</a>
+    </footer>
+  </main>
+
+  <script src="./config.js"></script>
+  <script src="./subpage.js"></script>
+</body>
+</html>

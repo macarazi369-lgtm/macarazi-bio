@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/consult", "destination": "/consult.html" },
+    { "source": "/consult/", "destination": "/consult.html" },
+    { "source": "/sales", "destination": "/sales.html" },
+    { "source": "/sales/", "destination": "/sales.html" }
+  ]
+}
